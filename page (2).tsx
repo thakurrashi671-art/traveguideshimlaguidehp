@@ -1,0 +1,1 @@
+import AccountPanel from "@/components/AccountPanel";export const metadata={title:"My account"};export default function Account(){return <section className="content"><AccountPanel/></section>}

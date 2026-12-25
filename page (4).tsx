@@ -1,0 +1,1 @@
+import AuthForm from "@/components/AuthForm";export const metadata={title:"Log in"};export default function Login(){return <section className="content"><AuthForm mode="login"/></section>}

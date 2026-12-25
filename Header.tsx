@@ -1,0 +1,3 @@
+import Link from "next/link";
+const links = [["Destinations","/sightseeing"],["Hotels","/hotels"],["Packages","/packages"],["Itinerary","/itinerary"],["Weather","/weather"],["About","/about"]];
+export default function Header(){return <header className="site-header"><Link href="/" className="brand"><span className="brand-mark">✦</span><span>Traveling <b>Himachal</b><small>THE HIMALAYAN ESCAPE</small></span></Link><nav>{links.map(([n,u])=><Link key={u} href={u}>{n}</Link>)}</nav><div className="header-actions"><Link className="login-link" href="/login">Log in</Link><Link className="button button-small" href="/contact">Plan a trip</Link></div></header>}

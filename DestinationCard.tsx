@@ -1,0 +1,3 @@
+import Link from "next/link";
+import type { Destination } from "@/lib/destinations";
+export default function DestinationCard({d}:{d:Destination}){return <Link href={`/destinations/${d.slug}`} className="destination-card"><div className="card-image" style={{backgroundImage:`url("${d.image}")`}}/><div className="card-copy"><span className="eyebrow">{d.region}</span><h3>{d.name}</h3><p>{d.description}</p><span className="text-link">Explore destination ↗</span></div></Link>}

@@ -1,0 +1,1 @@
+import AdminPanel from "@/components/AdminPanel";export const metadata={title:"Admin dashboard"};export default function Admin(){return <section className="content"><AdminPanel/></section>}
